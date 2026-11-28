@@ -1,7 +1,7 @@
 {
-  "extands": "../../tsconfig.base.json",
+  "extends": "../../tsconfig.base.json",
   "compilerOptions": {
     "jsx": "react-jsx",
-    "jsxImportSource": "@openui/react"
+    "jsxImportSource": "@opentui/react"
   }
 }
